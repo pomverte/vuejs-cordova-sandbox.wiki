@@ -10,9 +10,6 @@
 | /epreuves
 | listes des épreuves par grades
 
-| /epreuves/{ID}
-| épreuve 
-
 | /epreuves/{ID}/pratiquants
 | listes des pratiquants inscrits à une épreuve
 
