@@ -1,4 +1,8 @@
-= API Design
+= Référentiels
+
+* ?
+
+= Navigation
 
 |===
 | Path | Resource 
@@ -15,5 +19,3 @@
 | /epreuves/{XX}/pratiquants/{YY}/notes
 | notes d'un pratiquant inscrit à une épreuve
 |===
-
-
