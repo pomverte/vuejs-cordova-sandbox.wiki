@@ -1,0 +1,19 @@
+= API Design
+
+|===
+| Path | Resource 
+
+| /epreuves
+| listes des épreuves par grades
+
+| /epreuves/{ID}
+| épreuve 
+
+| /epreuves/{ID}/pratiquants
+| listes des pratiquants inscrits à une épreuve
+
+| /epreuves/{XX}/pratiquants/{YY}/notes
+| notes d'un pratiquant inscrit à une épreuve
+|===
+
+
